@@ -1,0 +1,7 @@
+﻿  z3.cpp
+C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\z3\z3.cpp(15,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\z3\z3.cpp(18,20): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\z3\z3.cpp(19,20): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\z3\z3.cpp(24,20): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\z3\z3.cpp(25,20): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+  z3.vcxproj -> C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\x64\Debug\z3.exe

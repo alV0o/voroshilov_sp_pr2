@@ -1,0 +1,4 @@
+﻿  z4.cpp
+C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\z4\z4.cpp(24,36): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\z4\z4.cpp(32,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  z4.vcxproj -> C:\Users\st310-08\Desktop\Voroshilov\pr2_sp_voroshilov\x64\Debug\z4.exe
